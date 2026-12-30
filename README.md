@@ -2,7 +2,7 @@
 
 Course homeworks for Digital Image Processing at Shahid Bahonar University of Kerman, implemented in Python with OpenCV, NumPy and Matplotlib.
 
-Each homework is kept in its own folder with its notebook, report and images:
+
 
 | Homework | Contents | Folder |
 |---|---|---|
